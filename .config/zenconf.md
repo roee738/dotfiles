@@ -2,7 +2,7 @@
 
 ## Initial Setup
 
-1. Install Bitwarden and uBlock Origin extensions
+1. Install Bitwarden, uBlock Origin, and SponsorBlock extensions
 2. Login to Bitwarden extension and set lock to 30 min timeout
 3. Go to uBlock preferences and check:
    - EasyList cookie notices
@@ -28,7 +28,6 @@
 1. Install the following mods:
     - Ghost Tabs
     - Private Mode Highlighting
-    - Remove Tab X
     - Zen Context Menu
       - Within Zen Context Menu settings, check everything except *Restore back all icons, Hide all icons, Apple zen workspace gradient, Apply zen accent color, Hide search web, Hide search in private window, Hide translate, and Hide pin tab.* In macOS, also uncheck the very top selection in order to enable the mod.
 
